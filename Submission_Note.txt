@@ -1,0 +1,40 @@
+# Milestone 5 – Four-Operation Calculator
+
+**Project:** Simple Calculator
+
+### Project Description
+
+I developed a simple calculator using HTML, CSS and JavaScript. It performs four basic mathematical operations using two numeric inputs.
+
+### Features Implemented
+
+- Accepts two numeric inputs.
+- Performs addition, subtraction, multiplication and division.
+- Uses separate JavaScript functions for each operation.
+- Displays the calculation result.
+- Shows error messages for blank inputs and division by zero.
+- Includes a responsive design for desktop and mobile screens.
+
+### Five Test Examples
+
+| Test             | Input  | Expected Result |
+| ---------------- | ------ | --------------- |
+| Addition         | 12 + 4 | 16              |
+| Subtraction      | 12 - 4 | 8               |
+| Multiplication   | 12 × 4 | 48              |
+| Division         | 12 ÷ 4 | 3               |
+| Division by zero | 12 ÷ 0 | Error message   |
+
+I also checked the blank-input validation.
+
+### What I Learned
+
+I learned how to create JavaScript functions, use switch statements, convert input values into numbers and handle invalid inputs.
+
+### Development Decision
+
+I used separate functions for all four mathematical operations to keep the code simple, organized and easy to understand.
+
+**Live Link:** https://vijaya-s-codes.github.io/Four_operation_calculator/
+
+**Screenshots:** Included in the project folder.
