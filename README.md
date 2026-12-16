@@ -42,5 +42,6 @@ A simple calculator built using **HTML, CSS and JavaScript** that performs four 
 Through this project, I practised JavaScript functions, switch statements, DOM manipulation, input validation and event handling.
 
 ---
-**Live Link:** [visit site]{https://vijaya-s-codes.github.io/Four_operation_calculator/}
+**Live Link:** [visit site](https://vijaya-s-codes.github.io/Four_operation_calculator/)
+
 **Project:** EdBytes Full Stack Development Internship – Milestone 5
